@@ -1,0 +1,11 @@
+# Configuration Cloudflare Pages (utilisee par Wrangler CLI et par l'integration Git).
+# Le dossier statique est `site/`. Le dossier `functions/` reste a la racine :
+# Cloudflare y cherche les Pages Functions, jamais dans le dossier de sortie.
+
+name = "kit-facture-electronique"
+pages_build_output_dir = "site"
+compatibility_date = "2026-12-14"
+
+# Les variables secretes ne sont PAS ecrites ici (fichier versionne).
+# Elles se definissent dans Cloudflare : Settings > Variables and Secrets,
+# ou en local : npx wrangler pages secret put RESEND_API_KEY --project-name kit-facture-electronique

@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Artefacts locaux
+node_modules/
+.wrangler/
+check-hero.png
+check-result.png
+*.log
+
+# Systeme
+.DS_Store
+Thumbs.db
+desktop.ini
